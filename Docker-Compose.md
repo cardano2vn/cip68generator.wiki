@@ -71,6 +71,6 @@ The `-d` flag runs the containers in detached mode.
 - For production, ensure secure configurations, such as SSL and proper firewall settings.
 - Use tools like `docker-compose restart` to restart individual services if needed.
 - For the first deployment, you need to create the tables in the database , run the following command to apply the Prisma schema to your database:  
-```bash
-npx prisma db push
-```
+   ```bash
+   npx prisma db push
+   ```
