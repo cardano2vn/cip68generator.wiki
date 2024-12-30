@@ -23,7 +23,6 @@
 * [Standalone][standalone]
 * [Docker Compose][compose] 
 ### [Pm2][pm2]
-### Other
 
 [about]: https://github.com/cardano2vn/cip68generator/wiki/about
 [faq]: https://github.com/cardano2vn/cip68generator/wiki/faq
