@@ -26,7 +26,7 @@
 [faq]: https://github.com/cardano2vn/cip68generator/wiki/FAQ
 [screenshots]: https://github.com/cardano2vn/cip68generator/wiki/Screenshots
 [authentication]: https://github.com/cardano2vn/cip68generator/wiki/Authentication
-[profile]: https://github.com/cardano2vn/cip68generator/wiki/profile
+[profile]: https://github.com/cardano2vn/cip68generator/wiki/Profile
 [update]: https://github.com/cardano2vn/cip68generator/wiki/Update
 [burn]: https://github.com/cardano2vn/cip68generator/wiki/Burn
 [metadata]: https://github.com/cardano2vn/cip68generator/wiki/Metadata
