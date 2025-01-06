@@ -1,5 +1,5 @@
 # Home
-* [About][about]
+* [About][home]
 * [FAQ][faq]
 * [Screenshots][screenshots]
 
@@ -22,7 +22,7 @@
 * [Docker Compose][docker-compose] 
 * [Local Development][development] 
 
-[about]: https://github.com/cardano2vn/cip68generator/wiki/About
+[home]: https://github.com/cardano2vn/cip68generator/wiki
 [faq]: https://github.com/cardano2vn/cip68generator/wiki/FAQ
 [screenshots]: https://github.com/cardano2vn/cip68generator/wiki/Screenshots
 [authentication]: https://github.com/cardano2vn/cip68generator/wiki/Authentication
