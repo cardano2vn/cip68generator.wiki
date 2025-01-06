@@ -7,7 +7,7 @@
 # User Guide
 ### [Authentication][authentication]
 ### Dashboard
-* [Profile][profile]
+* [Profile][pofile]
 * [Update][update] 
 * [Burn][burn]
 ### Mint
@@ -20,23 +20,19 @@
 
 # Deploy Guide
 ### Docker
-* [Standalone][standalone]
-* [Docker Compose][compose] 
-### [Pm2][pm2]
+* [Docker Compose][docker-compose] 
 
-[about]: https://github.com/cardano2vn/cip68generator/wiki/about
-[faq]: https://github.com/cardano2vn/cip68generator/wiki/faq
-[service-limits]: https://github.com/cardano2vn/cip68generator/wiki/service-limits
-[screenshots]: https://github.com/cardano2vn/cip68generator/wiki/screenshots
-[authentication]: https://github.com/cardano2vn/cip68generator/wiki/authentication
-[profile]: https://github.com/cardano2vn/cip68generator/wiki/profile
-[update]: https://github.com/cardano2vn/cip68generator/wiki/update
-[burn]: https://github.com/cardano2vn/cip68generator/wiki/burn
-[metadata]: https://github.com/cardano2vn/cip68generator/wiki/metadata
-[storage]: https://github.com/cardano2vn/cip68generator/wiki/storage
-[fast-collection]: https://github.com/cardano2vn/cip68generator/wiki/fast-collection
-[mint-one]: https://github.com/cardano2vn/cip68generator/wiki/mint-one
-[mint-many]: https://github.com/cardano2vn/cip68generator/wiki/mint-many
-[standalone]: https://github.com/cardano2vn/cip68generator/wiki/standalone
-[compose]: https://github.com/cardano2vn/cip68generator/wiki/compose
-[pm2]: https://github.com/cardano2vn/cip68generator/wiki/pm2
+[about]: https://github.com/cardano2vn/cip68generator/wiki/About
+[faq]: https://github.com/cardano2vn/cip68generator/wiki/FAQ
+[screenshots]: https://github.com/cardano2vn/cip68generator/wiki/Screenshots
+[authentication]: https://github.com/cardano2vn/cip68generator/wiki/Authentication
+[profile]: https://github.com/cardano2vn/cip68generator/wiki/Profile
+[update]: https://github.com/cardano2vn/cip68generator/wiki/Update
+[burn]: https://github.com/cardano2vn/cip68generator/wiki/Burn
+[metadata]: https://github.com/cardano2vn/cip68generator/wiki/Metadata
+[storage]: https://github.com/cardano2vn/cip68generator/wiki/Storage
+[fast-collection]: https://github.com/cardano2vn/cip68generator/wiki/Fast-Collection
+[mint-one]: https://github.com/cardano2vn/cip68generator/wiki/Mint-One
+[mint-many]: https://github.com/cardano2vn/cip68generator/wiki/Mint-Many
+[standalone]: https://github.com/cardano2vn/cip68generator/wiki/Standalone
+[docker-compose]: https://github.com/cardano2vn/cip68generator/wiki/Docker-Compose
