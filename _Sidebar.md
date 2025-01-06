@@ -7,7 +7,7 @@
 # User Guide
 ### [Authentication][authentication]
 ### Dashboard
-* [Profile][pofile]
+* [Profile][profile]
 * [Update][update] 
 * [Burn][burn]
 ### Mint
