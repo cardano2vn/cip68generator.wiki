@@ -19,8 +19,8 @@
 * [Fast Collection][fast-collection]
 
 # Deploy Guide
-### Docker
 * [Docker Compose][docker-compose] 
+* [Local Development][development] 
 
 [about]: https://github.com/cardano2vn/cip68generator/wiki/About
 [faq]: https://github.com/cardano2vn/cip68generator/wiki/FAQ
@@ -36,3 +36,4 @@
 [mint-many]: https://github.com/cardano2vn/cip68generator/wiki/Mint-Many
 [standalone]: https://github.com/cardano2vn/cip68generator/wiki/Standalone
 [docker-compose]: https://github.com/cardano2vn/cip68generator/wiki/Docker-Compose
+[development]: https://github.com/cardano2vn/cip68generator/wiki/Development
