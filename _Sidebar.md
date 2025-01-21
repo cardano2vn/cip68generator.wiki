@@ -11,8 +11,8 @@
 * [Update][update] 
 * [Burn][burn]
 ### Mint
-* [Mint an asset][Mint-an-asset]
-* [Mint many assets][Mint-many-assets] 
+* [Mint One][Mint-an-asset]
+* [Mint Many][Mint-many-assets] 
 ### Utilities
 * [Collection Metadata][metadata]
 * [Storage][storage] 
