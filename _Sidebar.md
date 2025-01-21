@@ -12,7 +12,7 @@
 * [Burn][burn]
 ### Mint
 * [Mint One][Mint-an-asset]
-* [Mint Many][Mint-many-assets] 
+* [Mint Many][Mint-many-assets]
 ### Utilities
 * [Collection Metadata][metadata]
 * [Storage][storage] 
