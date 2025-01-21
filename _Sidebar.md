@@ -11,10 +11,8 @@
 * [Update][update] 
 * [Burn][burn]
 ### Mint
-* [Mint One][burn]
-* [Mint Many][burn]
-* [Mint One][Mint-an-asset]
-* [Mint Many][Mint-many-assets]
+* [Mint an asset][mint-one]
+* [Mint many assets][mint-many]
 ### Utilities
 * [Collection Metadata][metadata]
 * [Storage][storage] 
@@ -34,8 +32,8 @@
 [metadata]: https://github.com/cardano2vn/cip68generator/wiki/Metadata
 [storage]: https://github.com/cardano2vn/cip68generator/wiki/Storage
 [fast-collection]: https://github.com/cardano2vn/cip68generator/wiki/Fast-Collection
-[mint-one]: https://github.com/cardano2vn/cip68generator/wiki/Mint-One
-[mint-many]: https://github.com/cardano2vn/cip68generator/wiki/Mint-Many
+[mint-one]: https://github.com/cardano2vn/cip68generator/wiki/Mint-an-asset
+[mint-many]: https://github.com/cardano2vn/cip68generator/wiki/Mint-many-assets
 [standalone]: https://github.com/cardano2vn/cip68generator/wiki/Standalone
 [docker-compose]: https://github.com/cardano2vn/cip68generator/wiki/Docker-Compose
 [development]: https://github.com/cardano2vn/cip68generator/wiki/Development
