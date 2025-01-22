@@ -8,6 +8,8 @@ For more information, please visit [CIP68](https://cips.cardano.org/cip/CIP-68)
 ## Which networks can CIP68 Generator be used with?
 CIP68 Generator can be configured to work well with one of the following Cardano networks: Mainnet, Preprod and Preview, Configuration instructions can be found at [local development](https://github.com/cardano2vn/cip68generator/wiki/Development)
 
+## Can I clone the CIP68 generator?
+Yes, you can absolutely clone the code and modify it to your liking, integrate it into your product and remember C2VN's contribution in your product
 
 ##  How are the fees for minting, updating or burning assets calculated?
 The fees for minting, updating or burning assets are calculated based on the transaction fee and the platform fee. Currently the platform fee is set to 0 ADA
