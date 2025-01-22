@@ -4,3 +4,22 @@ CIP68 Generator is the result of the project "Open source dynamic assets (Token/
 ## Which networks can CIP68 Generator be used with?
 
 CIP68 Generator can be configured to work well with one of the following Cardano networks: Mainnet, Preprod and Preview, Configuration instructions can be found at [local development](https://github.com/cardano2vn/cip68generator/wiki/Development)
+
+
+##  How are the fees for minting, updating or burning assets calculated?
+The fees for minting, updating or burning assets are calculated based on the transaction fee and the platform fee. Currently the platform fee is set to 0 ADA
+
+## Do I need to register with Token Registry after minting the asset?
+The answer is NO. CIP68 token has stored metadata onchain so new explorers, wallets, exchanges have integrated features to display
+
+## How much does it cost to edit my property information?
+Editing metadata is a transaction and the fee is currently just the transaction fee without any other fees.
+
+## How long do I have to wait to mint an asset?
+Almost instantly, maximum time is 20s.
+
+## Does your platform store my private keys?
+NO, we do not store users' private keys.
+
+## What channels can I contact support if I encounter an error
+We provide free support at https://t.me/cardano2vn/2853
