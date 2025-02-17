@@ -1,4 +1,4 @@
-co# Home
+# Home
 * [About][home]
 * [FAQ][faq]
 * [Screenshots][screenshots]
